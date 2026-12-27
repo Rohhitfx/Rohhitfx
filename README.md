@@ -14,7 +14,7 @@ Building practical **AI**, **Computer Vision**, and **Data Analytics** applicati
 AI-powered Applicant Tracking System (ATS) resume scorer with **FastAPI + Streamlit** microservices, **Groq LLM (Llama 3.3 70B)** structured parsing, **spaCy & Sentence Transformers** semantic skill validation, fuzzy job-description matching, Supabase Auth & history tracking, and downloadable 4-part **WeasyPrint** PDF reports.
 - **Stack:** Python 3.11, FastAPI, Streamlit, spaCy, Sentence Transformers, PyTorch, Groq API, Supabase, Jinja2, WeasyPrint, Docker, Railway
 
-### 🏋️‍♂️ [AI Gym Trainer](https://github.com/Rohhitfx/ai-gym-coach) · [Live App](https://ai-gym-coach-rohhitfx.streamlit.app)
+### 🏋️‍♂️ [AI Gym Trainer](https://github.com/Rohhitfx/ai-gym-coach) · [Live App (Railway)](https://ai-gym-coach-rohhitfx-production.up.railway.app) · [Streamlit Cloud](https://ai-gym-coach-rohhitfx.streamlit.app)
 Real-time AI gym form coach with browser-based **MediaPipe Pose Landmarker** tracking, automatic rep/set counting across 5 exercises, proactive **Groq LLM + gTTS** voice coaching, SQLite persistence, and an interactive **Workout Analytics Dashboard** (KPI cards, active streak, bar/line charts, exercise filter, CSV export).
 - **Stack:** Python 3.11, Streamlit, `streamlit-webrtc`, MediaPipe, OpenCV, Groq API, gTTS, SQLite, Pandas
 
