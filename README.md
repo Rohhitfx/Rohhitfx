@@ -1,4 +1,4 @@
-﻿# Hi, I'm Rohit Kailas Lande 👋
+# Hi, I'm Rohit Kailas Lande 👋
 
 Building practical **AI**, **Computer Vision**, and **Data Analytics** applications with Python, Streamlit, and modern LLM APIs.
 
@@ -9,6 +9,10 @@ Building practical **AI**, **Computer Vision**, and **Data Analytics** applicati
 ---
 
 ## 🚀 Featured Projects
+
+### 🎯 [AI Resume ATS Scorer](https://github.com/Rohhitfx/ai-resume-ats) · [Live App](https://frontend-production-5574e53b.up.railway.app) · [API Docs](https://backend-production-483a36aa.up.railway.app/docs)
+AI-powered Applicant Tracking System (ATS) resume scorer with **FastAPI + Streamlit** microservices, **Groq LLM (Llama 3.3 70B)** structured parsing, **spaCy & Sentence Transformers** semantic skill validation, fuzzy job-description matching, Supabase Auth & history tracking, and downloadable 4-part **WeasyPrint** PDF reports.
+- **Stack:** Python 3.11, FastAPI, Streamlit, spaCy, Sentence Transformers, PyTorch, Groq API, Supabase, Jinja2, WeasyPrint, Docker, Railway
 
 ### 🏋️‍♂️ [AI Gym Trainer](https://github.com/Rohhitfx/ai-gym-coach) · [Live App](https://ai-gym-coach-rohhitfx.streamlit.app)
 Real-time AI gym form coach with browser-based **MediaPipe Pose Landmarker** tracking, automatic rep/set counting across 5 exercises, proactive **Groq LLM + gTTS** voice coaching, SQLite persistence, and an interactive **Workout Analytics Dashboard** (KPI cards, active streak, bar/line charts, exercise filter, CSV export).
@@ -31,7 +35,7 @@ Interactive Power BI dashboard analysing mobile phone sales with DAX.
 ## 🛠️ Technical Skills
 
 - **Languages:** Python, SQL, TypeScript
-- **AI & Computer Vision:** MediaPipe, OpenCV, Groq LLM (`openai/gpt-oss-20b` / `120b`), Face & Voice Recognition, gTTS
-- **Web & Deployment:** Streamlit, `streamlit-webrtc`, Streamlit Community Cloud, HTML/CSS
+- **AI, NLP & Computer Vision:** spaCy, Sentence Transformers, PyTorch, Groq LLM (`llama-3.3-70b-versatile`, `openai/gpt-oss-20b` / `120b`), MediaPipe, OpenCV, Face & Voice Recognition, gTTS
+- **Web & Deployment:** FastAPI, Streamlit, `streamlit-webrtc`, Jinja2, WeasyPrint, Docker, Railway, Streamlit Community Cloud, HTML/CSS
 - **Data & Databases:** Pandas, NumPy, PyArrow, SQLite, Supabase, Power BI, DAX
-- **Tools:** Git, GitHub
+- **Tools:** Git, GitHub, RapidFuzz
