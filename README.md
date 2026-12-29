@@ -10,6 +10,10 @@ Building practical **AI**, **Computer Vision**, and **Data Analytics** applicati
 
 ## 🚀 Featured Projects
 
+### 🎨 [Neural Style Transfer (AdaIN)](https://github.com/Rohhitfx/neural-style-transfer) · [Live App](https://neural-style-transfer-production.up.railway.app)
+Arbitrary neural style transfer web app powered by **Adaptive Instance Normalization (AdaIN)** with a frozen **VGG-19** encoder and trained decoder, interactive **Style Strength (`α`)** control, automatic aspect-ratio-preserving resizing for CPU-safe inference, `/health` endpoint, and a lightweight CPU-only **Docker** image deployed on **Railway**.
+- **Stack:** Python 3.11, PyTorch, torchvision, Flask, Flask-WTF, Pillow, Gunicorn, Docker, Railway
+
 ### 🎯 [AI Resume ATS Scorer](https://github.com/Rohhitfx/ai-resume-ats) · [Live App](https://frontend-production-5574e53b.up.railway.app) · [API Docs](https://backend-production-483a36aa.up.railway.app/docs)
 AI-powered Applicant Tracking System (ATS) resume scorer with **FastAPI + Streamlit** microservices, **Groq LLM (Llama 3.3 70B)** structured parsing, **spaCy & Sentence Transformers** semantic skill validation, fuzzy job-description matching, Supabase Auth & history tracking, and downloadable 4-part **WeasyPrint** PDF reports.
 - **Stack:** Python 3.11, FastAPI, Streamlit, spaCy, Sentence Transformers, PyTorch, Groq API, Supabase, Jinja2, WeasyPrint, Docker, Railway
@@ -35,7 +39,7 @@ Interactive Power BI dashboard analysing mobile phone sales with DAX.
 ## 🛠️ Technical Skills
 
 - **Languages:** Python, SQL, TypeScript
-- **AI, NLP & Computer Vision:** spaCy, Sentence Transformers, PyTorch, Groq LLM (`llama-3.3-70b-versatile`, `openai/gpt-oss-20b` / `120b`), MediaPipe, OpenCV, Face & Voice Recognition, gTTS
-- **Web & Deployment:** FastAPI, Streamlit, `streamlit-webrtc`, Jinja2, WeasyPrint, Docker, Railway, Streamlit Community Cloud, HTML/CSS
+- **AI, NLP & Computer Vision:** spaCy, Sentence Transformers, PyTorch, `torchvision`, Neural Style Transfer (AdaIN), Pillow, Groq LLM (`llama-3.3-70b-versatile`, `openai/gpt-oss-20b` / `120b`), MediaPipe, OpenCV, Face & Voice Recognition, gTTS
+- **Web & Deployment:** FastAPI, Flask, Flask-WTF, Gunicorn, Streamlit, `streamlit-webrtc`, Jinja2, WeasyPrint, Docker, Railway, Streamlit Community Cloud, HTML/CSS
 - **Data & Databases:** Pandas, NumPy, PyArrow, SQLite, Supabase, Power BI, DAX
 - **Tools:** Git, GitHub, RapidFuzz
